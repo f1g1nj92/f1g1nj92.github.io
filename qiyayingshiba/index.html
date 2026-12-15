@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>七丫影视_七丫影视官网_影视资讯与观看指南</title>
+<meta name="description" content="七丫影视官方网站，提供影视剧资讯推荐、片单解析与观看指南，涵盖热门剧集、电影与幕后故事，帮你快速了解七丫影视精选内容。">
+<meta name="keywords" content="七丫影视,七丫影视官网,七丫影视资讯,影视推荐,剧集指南">
+<meta name="author" content="七丫影视">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.qiyayingshi.example/">
+<meta property="og:title" content="七丫影视_七丫影视官网_影视资讯与观看指南">
+<meta property="og:description" content="七丫影视官方网站，提供影视剧资讯推荐、片单解析与观看指南，涵盖热门剧集、电影与幕后故事。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.qiyayingshi.example/">
+<meta property="og:locale" content="zh_CN">
+<meta name="theme-color" content="#1d3a4a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "七丫影视",
+  "url": "https://www.qiyayingshi.example/",
+  "description": "七丫影视官方网站，提供影视剧资讯推荐、片单解析与观看指南。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.qiyayingshi.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "七丫影视",
+  "alternateName": "七丫影视官网",
+  "url": "https://www.qiyayingshi.example/",
+  "logo": "https://www.qiyayingshi.example/logo.png",
+  "sameAs": ["https://weibo.example/qiyayingshi", "https://douyin.example/qiyayingshi"],
+  "foundingDate": "2016-05-18",
+  "description": "七丫影视专注于影视资讯整理、片单推荐与观剧指南，为观众提供清晰的选片参考。"
+}
+</script>
+<style>
+:root{
+  --brand:#1d3a4a;
+  --brand-2:#2d5f73;
+  --accent:#e8a33d;
+  --accent-soft:#f4d9a8;
+  --ink:#14202a;
+  --ink-2:#40525f;
+  --line:#d7e0e5;
+  --bg:#f6f8f9;
+  --bg-2:#eef2f4;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(20,32,42,.10);
+  --shadow-sm:0 3px 12px rgba(20,32,42,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+::selection{background:var(--accent-soft);color:var(--ink);}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.15rem;}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--accent);color:var(--brand);padding:.6rem 1rem;z-index:999;font-weight:700;
+}
+.skip-link:focus{left:1rem;top:1rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(29,58,74,.96);
+  backdrop-filter:saturate(140%) blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:4.1rem;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;color:#fff;letter-spacing:.04em;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:2.15rem;height:2.15rem;border-radius:11px;
+  background:linear-gradient(135deg,var(--accent),#f3c877);
+  color:var(--brand);display:grid;place-items:center;
+  font-size:.95rem;font-weight:900;line-height:1;
+}
+.logo:hover{color:#fff;}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+}
+.main-nav{margin-left:auto;}
+.nav-list{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;
+}
+.nav-list a{
+  display:block;color:#dbe6ec;padding:.55rem .78rem;border-radius:9px;
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a[aria-current="true"]{
+  background:rgba(232,163,61,.16);color:#fff;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 420px at 12% 10%, rgba(232,163,61,.22), transparent 60%),
+    linear-gradient(140deg,#16303d 0%,#1d3a4a 45%,#2d5f73 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.07) 1px, transparent 1px);
+  background-size:22px 22px;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+  padding:3.4rem 0 3.8rem;
+}
+.hero-badge{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  background:rgba(232,163,61,.18);border:1px solid rgba(232,163,61,.5);
+  color:var(--accent-soft);padding:.28rem .78rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:.2rem 0 .9rem;letter-spacing:-.01em;
+}
+.hero h1 span{color:var(--accent);}
+.hero p.lead{font-size:1.02rem;color:#c9d8e0;margin:0 0 1.5rem;max-width:34rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#1d3a4a;}
+.btn-primary:hover{color:#1d3a4a;background:#f0b458;transform:translateY(-2px);box-shadow:0 10px 22px rgba(232,163,61,.32);}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.32);}
+.btn-ghost:hover{background:rgba(255,255,255,.18);color:#fff;transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.9rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:12px;padding:.7rem .8rem;
+}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--accent);line-height:1.3;}
+.hero-stats span{font-size:.8rem;color:#b9cbd5;}
+.hero-visual{
+  position:relative;border-radius:18px;overflow:hidden;
+  box-shadow:0 26px 54px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-visual img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+
+/* Sections */
+section{padding:3.4rem 0;}
+.sec-head{margin-bottom:2rem;max-width:46rem;}
+.eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:.18em;color:var(--brand-2);
+  text-transform:uppercase;display:block;margin-bottom:.45rem;
+}
+.sec-head h2{
+  font-size:clamp(1.45rem,2.8vw,2.05rem);line-height:1.3;margin:0 0 .6rem;color:var(--brand);
+}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem;}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:start;}
+.about-grid p{margin:0 0 1rem;color:var(--ink-2);}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+.about-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.about-figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .8rem;background:var(--white);}
+.value-list{list-style:none;padding:0;margin:1.3rem 0 0;display:grid;gap:.7rem;}
+.value-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:var(--white);
+  border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;font-size:.94rem;
+}
+.value-list b{color:var(--brand);}
+.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);margin-top:.55rem;flex:none;}
+
+/* Works / filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;align-items:center;}
+.filter-btn{
+  background:var(--white);border:1px solid var(--line);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-wrap{margin-left:auto;display:flex;gap:.5rem;align-items:center;}
+.search-wrap input{
+  width:14rem;max-width:60vw;padding:.45rem .8rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--white);color:var(--ink);font-size:.9rem;
+}
+.filter-count{font-size:.85rem;color:var(--ink-2);margin:0 0 1.2rem;}
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.35rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd2db;}
+.card-thumb{position:relative;overflow:hidden;background:var(--bg-2);}
+.card-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover .card-thumb img{transform:scale(1.05);}
+.tag-chip{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(29,58,74,.86);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--brand);line-height:1.4;}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.55rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-2);}
+.card-actions{display:flex;gap:.45rem;flex-wrap:wrap;padding:0 1.05rem 1rem;}
+.mini-btn{
+  background:var(--bg-2);border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.3rem .7rem;font-size:.8rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.mini-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+.mini-btn[data-active="true"],.mini-btn.faved{background:var(--accent-soft);border-color:var(--accent);color:#7a4d06;}
+.mini-btn.liked{background:#fde5e5;border-color:#e8a3a3;color:#a12b2b;}
+.empty-hint{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);background:var(--white);
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2.4rem 1rem;font-size:.95rem;
+}
+
+/* Process */
+#process{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:var(--bg);border-radius:var(--radius);padding:1.3rem 1.15rem;border:1px solid var(--line);
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow-sm);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:900;color:var(--accent);display:block;line-height:1;margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .45rem;font-size:1.02rem;color:var(--brand);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* News */
+.news-layout{display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;}
+.news-list{display:grid;gap:1.1rem;}
+.news-item{
+  display:grid;grid-template-columns:11rem 1fr;gap:1rem;background:var(--white);
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:box-shadow .2s,transform .2s;
+}
+.news-item:hover{box-shadow:var(--shadow-sm);transform:translateY(-3px);}
+.news-item img{width:100%;height:100%;min-height:8rem;object-fit:cover;}
+.news-content{padding:1rem 1.1rem .95rem 0;}
+.news-content time{font-size:.78rem;color:var(--brand-2);letter-spacing:.04em;}
+.news-content h3{margin:.3rem 0 .4rem;font-size:1.05rem;color:var(--brand);}
+.news-content p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.news-side{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;}
+.news-side h3{margin:0 0 .8rem;font-size:1.05rem;color:var(--brand);}
+.rank-list{list-style:none;padding:0;margin:0;display:grid;gap:.75rem;}
+.rank-list li{display:flex;gap:.65rem;font-size:.92rem;color:var(--ink-2);}
+.rank-num{
+  flex:none;width:1.55rem;height:1.55rem;border-radius:8px;background:var(--brand);
+  color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+.rank-num.top{background:var(--accent);color:#1d3a4a;}
+
+/* FAQ */
+#faq{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.faq-list{display:grid;gap:.7rem;max-width:56rem;margin:0 auto;}
+.faq-item{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--white);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--brand);padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--bg);}
+.faq-q .icon{flex:none;font-size:1.15rem;color:var(--accent);transition:transform .25s;}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem;border-top:1px solid transparent;}
+.faq-a[hidden]{display:none;}
+
+/* CTA / subscribe */
+#join{
+  background:linear-gradient(135deg,#1d3a4a,#2d5f73);color:#fff;border-radius:0;
+}
+.join-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;}
+.join-grid h2{color:#fff;font-size:clamp(1.4rem,2.7vw,2rem);margin:.2rem 0 .7rem;}
+.join-grid p{color:#c6d7df;margin:0;font-size:.96rem;}
+.join-form{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:1.3rem;}
+.join-form label{display:block;font-size:.85rem;color:#dbe6ec;margin-bottom:.35rem;}
+.join-form input{
+  width:100%;padding:.65rem .85rem;border-radius:10px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.95);color:var(--ink);font-size:.94rem;font-family:inherit;
+  margin-bottom:.8rem;
+}
+.join-form .btn{width:100%;}
+.form-msg{font-size:.85rem;color:var(--accent-soft);margin:.7rem 0 0;min-height:1.2rem;}
+
+/* Footer */
+.site-footer{background:#14242e;color:#aebec7;padding:2.8rem 0 2rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;letter-spacing:.04em;}
+.site-footer p{font-size:.9rem;margin:0 0 .7rem;}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem;}
+.footer-links a{color:#aebec7;}
+.footer-links a:hover{color:var(--accent);}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8ea1ab;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:90;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--accent);color:#1d3a4a;font-size:1.1rem;font-weight:900;
+  box-shadow:0 8px 20px rgba(0,0,0,.25);opacity:0;visibility:hidden;
+  transition:opacity .25s,transform .25s,visibility .25s;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.68rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.28);z-index:200;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem;gap:1.6rem;}
+  .hero-visual{order:-1;}
+  .works-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .news-layout{grid-template-columns:1fr;}
+  .about-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .join-grid{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--brand);border-top:1px solid rgba(255,255,255,.1);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block;}
+  .nav-list{flex-direction:column;gap:.15rem;}
+  .nav-list a{padding:.7rem .8rem;}
+  section{padding:2.6rem 0;}
+  .works-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;}
+  .news-item img{min-height:10rem;aspect-ratio:16/9;}
+  .news-content{padding:0 1.05rem 1rem;}
+  .search-wrap{margin-left:0;width:100%;}
+  .search-wrap input{width:100%;max-width:none;}
+  .hero-stats{grid-template-columns:1fr;gap:.5rem;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+}
+@media (max-width:420px){
+  .logo{font-size:1.15rem;}
+  .logo-mark{width:1.9rem;height:1.9rem;}
+  .btn{padding:.66rem 1.05rem;font-size:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="七丫影视 首页">
+      <span class="logo-mark" aria-hidden="true">七丫</span>七丫影视
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#works">精选内容</a></li>
+        <li><a href="#process">选片方法</a></li>
+        <li><a href="#news">资讯速递</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">订阅联络</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">七丫影视 · 内容与指南</span>
+        <h1 id="hero-title">七丫影视：把好片单讲清楚的<span>影视资讯平台</span></h1>
+        <p class="lead">七丫影视专注剧集与电影的整理、解析与推荐。我们用清晰的栏目、真实的幕后笔记和可执行的选片方法，帮你从海量片单里找到当下真正值得看的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#process">了解选片方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,200+</b><span>累计收录作品</span></div>
+          <div><b>86</b><span>深度解析专题</span></div>
+          <div><b>10年</b><span>持续更新记录</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1100&q=80" alt="电影院放映厅中银幕亮起的场景，象征七丫影视的影视内容推荐栏目" width="1100" height="688" loading="eager" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="about-grid">
+        <div>
+          <div class="sec-head">
+            <span class="eyebrow">关于七丫影视</span>
+            <h2 id="about-title">做观众的“看片参谋”，而不是片单堆砌者</h2>
+          </div>
+          <p>七丫影视成立于2016年，最初只是一份记录连载剧集进度的手写表格，后来逐步扩展为覆盖剧集、电影、纪录片与短片的内容整理平台。我们相信，观众真正缺的从来不是片源数量，而是一个能说清“为什么值得看、适合什么时候看、和什么一起看”的参考坐标。</p>
+          <p>因此，七丫影视的每一份推荐都尽量交代三件事：作品的类型与节奏、适合的观看场景、以及可能不适合的人群。这套略显啰嗦的写法，让不少读者把七丫影视当成选片前的最后一道确认，而不是流量的中转站。</p>
+          <p>编辑团队坚持人工审看后再撰写摘要，拒绝复制式拼贴；对正在更新的剧集，也会在关键节点补充节奏提示，避免剧透破坏体验。我们希望七丫影视三个字，在观众心里等同于“可靠但不刻板”。</p>
+          <ul class="value-list">
+            <li><span class="dot" aria-hidden="true"></span><span><b>真实观察：</b>每份解析都基于实际观看记录，标注节奏、情绪浓度与适合的观看时长。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>克制表达：</b>不夸大、不刷榜，用可验证的信息帮助判断，而不是制造焦虑。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>长期更新：</b>已完结作品补充回看价值，连载作品跟踪制作动态，形成可持续的片库。</span></li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=900&q=80" alt="观众手持纸质票根与爆米花的细节，体现七丫影视的观影视听体验" width="900" height="675" loading="lazy" decoding="async">
+          <figcaption>七丫影视编辑部 · 内容审看现场记录</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">精选内容</span>
+        <h2 id="works-title">七丫影视本月推荐：按类型快速找到合适的那一部</h2>
+        <p>用标签筛选或关键词搜索，查看不同类型的作品说明。每条都标注了节奏与适合场景，方便快速判断。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="内容类型筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="剧集" aria-pressed="false">剧集</button>
+        <button class="filter-btn" data-filter="电影" aria-pressed="false">电影</button>
+        <button class="filter-btn" data-filter="纪录片" aria-pressed="false">纪录片</button>
+        <button class="filter-btn" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <div class="search-wrap">
+          <input type="search" id="workSearch" placeholder="搜索标题或简介…" aria-label="搜索七丫影视片单内容">
+        </div>
+      </div>
+      <p class="filter-count" id="filterCount" aria-live="polite">共 6 条内容</p>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="card" data-tags="剧集 悬疑">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?auto=format&fit=crop&w=700&q=80" alt="雨夜城市街灯下的街道剧照，对应七丫影视悬疑剧集《雾中来信》" width="700" height="438" loading="lazy" decoding="async">
+            <span class="tag-chip">剧集 · 悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>雾中来信</h3>
+            <p>以小镇邮局为线索的群像悬疑剧，前四集铺陈节奏较慢，第六集后信息密度明显上升，适合连续观看并留意细节。</p>
+            <div class="card-meta"><span>12集</span><span>·</span><span>每集约45分钟</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn" data-like="雾中来信">👍 点赞 <span class="num">28</span></button>
+            <button class="mini-btn" data-fav="雾中来信">☆ 收藏</button>
+            <button class="mini-btn" data-copy="七丫影视推荐《雾中来信》">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电影 悬疑">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=80" alt="老式胶片放映机与光束的剧照，对应七丫影视电影专栏《第七码头》" width="700" height="438" loading="lazy" decoding="async">
+            <span class="tag-chip">电影 · 悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七码头</h3>
+            <p>双线叙事的港口题材电影，画面偏冷，后半段依赖人物关系推进。适合晚上单独观看，结尾留白较多。</p>
+            <div class="card-meta"><span>112分钟</span><span>·</span><span>剧情 / 悬疑</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn" data-like="第七码头">👍 点赞 <span class="num">19</span></button>
+            <button class="mini-btn" data-fav="第七码头">☆ 收藏</button>
+            <button class="mini-btn" data-copy="七丫影视推荐《第七码头》">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧集">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=80" alt="傍晚阳台与暖色灯光的居家剧照，对应七丫影视生活剧《晚风有信》" width="700" height="438" loading="lazy" decoding="async">
+            <span class="tag-chip">剧集 · 生活</span>
+          </div>
+          <div class="card-body">
+            <h3>晚风有信</h3>
+            <p>慢节奏都市生活剧，以家庭对话为主场景，情绪起伏温和，适合下班后放松观看，也能当作通勤时的轻量剧集。</p>
+            <div class="card-meta"><span>24集</span><span>·</span><span>每集约40分钟</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn" data-like="晚风有信">👍 点赞 <span class="num">34</span></button>
+            <button class="mini-btn" data-fav="晚风有信">☆ 收藏</button>
+            <button class="mini-btn" data-copy="七丫影视推荐《晚风有信》">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录片">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=700&q=80" alt="星空与山脊的延时摄影画面，对应七丫影视纪录片《山海课》" width="700" height="438" loading="lazy" decoding="async">
+            <span class="tag-chip">纪录片 · 自然</span>
+          </div>
+          <div class="card-body">
+            <h3>山海课</h3>
+            <p>记录沿海渔村与高原科考队日常的纪实系列，镜头语言干净，解说克制，适合周末午后与家人一起看。</p>
+            <div class="card-meta"><span>8集</span><span>·</span><span>每集约50分钟</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn" data-like="山海课">👍 点赞 <span class="num">22</span></button>
+            <button class="mini-btn" data-fav="山海课">☆ 收藏</button>
+            <button class="mini-btn" data-copy="七丫影视推荐《山海课》">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电影">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" alt="城市夜景与橱窗反光的电影感画面，对应七丫影视电影《灯下三年》" width="700" height="438" loading="lazy" decoding="async">
+            <span class="tag-chip">电影 · 都市</span>
+          </div>
+          <div class="card-body">
+            <h3>灯下三年</h3>
+            <p>围绕一家深夜小店展开的都市电影，群像清晰，台词密度高。建议戴耳机观看，环境音细节是重要看点。</p>
+            <div class="card-meta"><span>98分钟</span><span>·</span><span>都市 / 温情</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn" data-like="灯下三年">👍 点赞 <span class="num">16</span></button>
+            <button class="mini-btn" data-fav="灯下三年">☆ 收藏</button>
+            <button class="mini-btn" data-copy="七丫影视推荐《灯下三年》">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧集 纪录片">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=80" alt="摄影棚内的灯光与设备，对应七丫影视幕后纪录《片场十二时》" width="700" height="438" loading="lazy" decoding="async">
+            <span class="tag-chip">纪录片 · 幕后</span>
+          </div>
+          <div class="card-body">
+            <h3>片场十二时</h3>
+            <p>跟拍一个拍摄日十二小时的幕后纪录，呈现灯光、道具与调度之间的协作。适合对影视制作流程感兴趣的观众。</p>
+            <div class="card-meta"><span>6集</span><span>·</span><span>每集约35分钟</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn" data-like="片场十二时">👍 点赞 <span class="num">25</span></button>
+            <button class="mini-btn" data-fav="片场十二时">☆ 收藏</button>
+            <button class="mini-btn" data-copy="七丫影视推荐《片场十二时》">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">选片方法</span>
+        <h2 id="process-title">七丫影视的四步选片法：先看节奏，再定心情</h2>
+        <p>与其在首页反复滑动，不如按下面四步快速缩小范围。这套方法也是七丫影视编辑部的日常工作流程。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>明确观看场景</h3>
+          <p>通勤、深夜、周末午后对应的注意力长度完全不同。先确定可用的时间段，再决定看剧集还是电影。</p>
+        </div>
+        <div class="step">
+          <h3>判断节奏偏好</h3>
+          <p>喜欢信息密集还是情绪舒缓？七丫影视在每条说明里标注节奏，帮助避开“开头太慢”或“追得太累”的情况。</p>
+        </div>
+        <div class="step">
+          <h3>查看情绪浓度</h3>
+          <p>悬疑类作品在深夜观看的压迫感更强，温情作品更适合家人同看。把情绪预期写清楚，减少意外。</p>
+        </div>
+        <div class="step">
+          <h3>记录与复盘</h3>
+          <p>看完后回看条目，补充自己的感受。长期积累下来，会形成一份专属的观影片单，比榜单更有参考价值。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">资讯速递</span>
+        <h2 id="news-title">七丫影视观察：近期行业动态与片场手记</h2>
+        <p>聚焦制作动向、播出节奏与幕后故事，为选片提供背景参考。</p>
+      </div>
+      <div class="news-layout">
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=80" alt="剪辑室中双屏幕与时间线画面，对应七丫影视后期流程报道" width="600" height="400" loading="lazy" decoding="async">
+            <div class="news-content">
+              <time datetime="2026-11-28">2026年11月28日</time>
+              <h3>后期流程前置化，让剧集节奏更可控</h3>
+              <p>近期多部剧集把粗剪环节提前到拍摄中期，导演与剪辑师同步确认关键场次的长度。七丫影视在跟访时注意到，这种做法让成片的段落节奏更均匀，也让宣发期的物料准备更有余量。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80" alt="手持摄影机与稳定器的拍摄现场，对应七丫影视影像技术报道" width="600" height="400" loading="lazy" decoding="async">
+            <div class="news-content">
+              <time datetime="2026-11-19">2026年11月19日</time>
+              <h3>小体量剧组的影像方案正在变得轻巧</h3>
+              <p>轻量稳定器与便携监看的普及，让外景拍摄的调整成本明显下降。对于中小成本项目来说，更灵活的现场方案意味着可以多保留一些即兴表演的瞬间，成片质感也更贴近真实。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80" alt="影院大厅取票机与观众的场景，对应七丫影视播映观察" width="600" height="400" loading="lazy" decoding="async">
+            <div class="news-content">
+              <time datetime="2026-11-08">2026年11月8日</time>
+              <h3>重映与放映专场增多，老片的价值被重新看见</h3>
+              <p>经典影片的修复重映与主题展映正在增多，观众愿意为完整的视听体验走进影院。七丫影视将陆续整理适合大银幕重看的作品清单，并标注画面与声音方面值得留意的段落。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=80" alt="夜晚写作桌上的剧本与台灯，对应七丫影视剧本创作观察" width="600" height="400" loading="lazy" decoding="async">
+            <div class="news-content">
+              <time datetime="2026-10-30">2026年10月30日</time>
+              <h3>短集数剧集的叙事效率成为讨论焦点</h3>
+              <p>越来越多剧集选择更短的集数与更集中的时间线，强调单集完成度。七丫影视认为，这种取舍对观众更友好，但也要求创作者在前两集就建立足够清晰的人物动机。</p>
+            </div>
+          </article>
+        </div>
+        <aside class="news-side" aria-labelledby="rank-title">
+          <h3 id="rank-title">七丫影视热度参考</h3>
+          <ol class="rank-list">
+            <li><span class="rank-num top">1</span><span>雾中来信 · 追更讨论度上升</span></li>
+            <li><span class="rank-num top">2</span><span>山海课 · 周末时段回看率高</span></li>
+            <li><span class="rank-num">3</span><span>晚风有信 · 通勤场景适配度好</span></li>
+            <li><span class="rank-num">4</span><span>第七码头 · 双线叙事讨论集中</span></li>
+            <li><span class="rank-num">5</span><span>片场十二时 · 行业观众反馈积极</span></li>
+          </ol>
+          <p style="font-size:.86rem;color:var(--ink-2);margin:.9rem 0 0;">热度参考用于呈现内容关注度差异，不代表播出平台排位。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于七丫影视的常见问答</h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">七丫影视主要提供哪些内容？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a" hidden>七丫影视围绕剧集、电影与纪录片整理片单，提供节奏说明、适合观看的场景提示和幕后手记。我们把重点放在帮助判断，而不是简单罗列作品名称。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单里的解析会包含剧透吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a" hidden>常规推荐只说明类型、节奏与氛围，不透露关键转折；涉及讨论性较强的作品时，会在段落前明确标注提示，读者可以自行决定是否继续阅读。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交想要收录的作品？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a" hidden>可以通过页面下方的订阅表单留下作品名称与推荐理由，七丫影视编辑部会按优先级安排审看，并在收录后附上完整说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">七丫影视的更新频率是怎样的？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a" hidden>精选片单按月更新，资讯速递保持每周整理。对于正在连载的作品，我们会在关键集数后补充节奏提示，帮助观众判断是否继续跟进。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以在手机上正常浏览七丫影视吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a" hidden>页面采用响应式布局，导航在窄屏下会折叠为菜单按钮，图片自适应容器宽度，筛选与搜索在移动端同样可用。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="container join-grid">
+      <div>
+        <span class="eyebrow" style="color:var(--accent-soft)">订阅与联络</span>
+        <h2 id="join-title">订阅七丫影视月度片单</h2>
+        <p>每月初收到一份精简片单，包含节奏提示与适合的观看场景。无推送打扰，可随时退订。</p>
+      </div>
+      <form class="join-form" id="joinForm" novalidate>
+        <label for="joinEmail">邮箱地址</label>
+        <input type="email" id="joinEmail" name="email" placeholder="name@example.com" autocomplete="email" required>
+        <button class="btn btn-primary" type="submit">提交订阅</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>七丫影视</h3>
+        <p>七丫影视是面向观众的影视内容整理与推荐平台，以片单解析、资讯速递与选片方法为主要栏目，帮助读者高效找到合适的作品。</p>
+        <p>本页内容为七丫影视编辑部整理发布。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#works">精选内容</a></li>
+          <li><a href="#process">选片方法</a></li>
+          <li><a href="#news">资讯速递</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul class="footer-links">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">月度片单订阅</a></li>
+          <li><a href="#works">标签筛选说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注七丫影视</h3>
+        <ul class="footer-links">
+          <li><a href="#top">官方微博</a></li>
+          <li><a href="#top">短视频账号</a></li>
+          <li><a href="#top">编辑部邮箱</a></li>
+          <li><a href="#top">内容合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 七丫影视 · 保留所有权利</span>
+      <span>关键词：七丫影视 · 七丫影视官网 · 影视资讯推荐</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* ---------- 筛选 + 搜索 ---------- */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('workSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .card'));
+  var filterCount = document.getElementById('filterCount');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var hint = document.querySelector('.empty-hint');
+    if(visible === 0){
+      if(!hint){
+        hint = document.createElement('div');
+        hint.className = 'empty-hint';
+        hint.textContent = '没有找到匹配的内容，试试更换标签或搜索词。';
+        document.getElementById('worksGrid').appendChild(hint);
+      }
+    } else if(hint){
+      hint.remove();
+    }
+    filterCount.textContent = '共 ' + visible + ' 条内容';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeFilter = btn.getAttribute('data-filter');
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ searchInput.value = ''; applyFilter(); }
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  document.querySelectorAll('.mini-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.hasAttribute('data-like')){
+        var num = btn.querySelector('.num');
+        var n = parseInt(num.textContent, 10);
+        if(btn.classList.toggle('liked')){
+          num.textContent = n + 1;
+          showToast('已点赞《' + btn.getAttribute('data-like') + '》');
+        } else {
+          num.textContent = n - 1;
+          showToast('已取消点赞');
+        }
+      } else if(btn.hasAttribute('data-fav')){
+        var on = btn.classList.toggle('faved');
+        btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+        showToast(on ? '已加入收藏清单' : '已取消收藏');
+      } else if(btn.hasAttribute('data-copy')){
+        var title = btn.getAttribute('data-copy');
+        var link = 'https://www.qiyayingshi.example/#works';
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(title + ' ' + link).then(function(){
+            showToast('链接已复制到剪贴板');
+          }).catch(function(){
+            showToast('复制失败，请手动复制地址');
+          });
+        } else {
+          showToast('链接已生成：' + link);
+        }
+      }
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var ans = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){ ans.hidden = true; } else { ans.hidden = false; }
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var form = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  var email = document.getElementById('joinEmail');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (email.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      email.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一期七丫影视月度片单将发送至 ' + v + '。';
+    email.value = '';
+    showToast('订阅已提交');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
